@@ -96,7 +96,7 @@ public class MainActivity extends Activity {
         pitchText = (TextView) findViewById(R.id.pitchText);
         rateText = (TextView) findViewById(R.id.rateText);
 
-        sharedPreferences = getSharedPreferences("XVoiceChanger", MODE_WORLD_READABLE);
+        sharedPreferences = getSharedPreferences("XVoiceChanger", MODE_PRIVATE);
         editor = sharedPreferences.edit();
 
         tempo = sharedPreferences.getInt("tempo", -20);
